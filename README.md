@@ -1,4 +1,4 @@
-# 👩‍💻 Larissa Moreira de Alencar Giffoni Lacerda
+# 👩‍💻 Larissa Giffoni 
 
 🎓 Cursando Engenharia de Software no CEUB  
 
