@@ -1,3 +1,4 @@
+![Larissa Giffoni — AI Engineering](./banner.png)
 # Larissa Giffoni
 
 **AI Engineering · Software Architecture · Software Engineering**
