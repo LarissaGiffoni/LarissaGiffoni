@@ -1,5 +1,5 @@
 ![Larissa Giffoni — AI Engineering](./Arquitetura%20multiagente%20em%20azul%20ciano.png)
-# Larissa Giffoni
+
 
 **AI Engineering · Software Architecture · Software Engineering**
 
